@@ -9,4 +9,4 @@ Cada arquivo funciona sozinho no navegador, sem instalação. Os dados ficam no 
 
 Software desenvolvido por Joelma Barcellos Santanna – Técnica Pedagógica da Secretaria Municipal de Educação de Cariacica (SEME).
 
-Versão de 02/12/2026 17:55
+Versão de 02/12/2026 19:18
